@@ -1,3 +1,10 @@
 import {getBaseEmail} from "./services/email";
 
-getBaseEmail("Carla");
+async function main(){
+    console.log(await getBaseEmail("Carla"));
+
+    console.log("finalizado");
+    console.log("...");
+}
+
+main();
